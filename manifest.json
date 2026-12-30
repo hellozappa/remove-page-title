@@ -1,0 +1,9 @@
+{
+  "id": "remove-page-title",
+  "name": "Remove Page Title",
+  "version": "0.1.2",
+  "minAppVersion": "1.16.0",
+  "description": "Remove the first Markdown heading when it is an H1 that matches the displayed inline title.",
+  "author": "Chris Zappa",
+  "isDesktopOnly": false
+}
